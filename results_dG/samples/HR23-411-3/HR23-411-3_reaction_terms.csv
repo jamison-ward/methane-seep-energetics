@@ -1,0 +1,9 @@
+sample,reaction_id,equation,species,stoich,log_activity
+HR23-411-3,rxn_18_12,2 H2O + CH4 = CO2 + 4 H2,H2O,-2,-0.00765364
+HR23-411-3,rxn_18_12,2 H2O + CH4 = CO2 + 4 H2,CH4,-1,-2.0481
+HR23-411-3,rxn_18_12,2 H2O + CH4 = CO2 + 4 H2,CO2,1,-2.7693
+HR23-411-3,rxn_18_12,2 H2O + CH4 = CO2 + 4 H2,H2,4,-8.3148
+HR23-411-3,rxn_12_18,CO2 + 4 H2 = 2 H2O + CH4,CO2,-1,-2.7693
+HR23-411-3,rxn_12_18,CO2 + 4 H2 = 2 H2O + CH4,H2,-4,-8.3148
+HR23-411-3,rxn_12_18,CO2 + 4 H2 = 2 H2O + CH4,H2O,2,-0.00765364
+HR23-411-3,rxn_12_18,CO2 + 4 H2 = 2 H2O + CH4,CH4,1,-2.0481

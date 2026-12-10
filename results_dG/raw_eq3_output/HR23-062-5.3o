@@ -1,0 +1,952 @@
+
+ EQ3/6, Version 8.0a (EQ3/6-V8-REL-V8.0a-PC)
+ EQ3NR Speciation-Solubility Code (EQ3/6-V8-EQ3NR-EXE-R43a-PC)
+ Supported by the following EQ3/6 libraries:
+   EQLIB (EQ3/6-V8-EQLIB-LIB-R43a-PC)
+   EQLIBG (EQ3/6-V8-EQLIBG-LIB-R43a-PC)
+   EQLIBU (EQ3/6-V8-EQLIBU-LIB-R43a-PC)
+
+ Copyright (c) 1987, 1990-1993, 1995, 1997, 2002 The Regents of the
+ University of California, Lawrence Livermore National Laboratory.
+ All rights reserved.
+
+ This work is subject to additional statements and
+ disclaimers which may be found in the README.txt file
+ included in the EQ3/6 software transmittal package.
+
+
+ Run  14:00:26  10Dec2026
+
+
+ Reading the data1 file header section ...
+
+ Reading the rest of the DATA1 file ...
+
+   The data file title is:
+
+     data0.dyn
+     Water model: SUPCRT92
+     TP points: 1
+
+   Continuing to read the DATA1 file ...
+
+ * Note - (EQLIB/inbdot) The following aqueous species have been assigned
+       a default hard core diameter of  4.000 x 10**-8 cm:
+
+         S2(g)
+
+   Done reading the DATA1 file.
+
+ The redox basis species is O2(g).
+
+
+ Reading problem   1 from the input file ...
+
+|------------------------------------------------------------------------------|
+| Title                  | (utitl(n))                                          |
+|------------------------------------------------------------------------------|
+|                                                                              |
+|Sample: HR23-062-5                                                            |
+|                                                                              |
+|------------------------------------------------------------------------------|
+|Special Basis Switches (for model definition only)       | (nsbswt)           |
+|------------------------------------------------------------------------------|
+|Replace |None                                            | (usbsw(1,n))       |
+|   with |None                                            | (usbsw(2,n))       |
+|------------------------------------------------------------------------------|
+|Temperature (C)         | 2.10000E+01| (tempc)                                |
+|------------------------------------------------------------------------------|
+|Pressure option (jpres3):                                                     |
+|  [ ] ( 0) Data file reference curve value                                    |
+|  [ ] ( 1) 1.013-bar/steam-saturation curve value                             |
+|  [x] ( 2) Value (bars) | 1.00000E+00| (press)                                |
+|------------------------------------------------------------------------------|
+|Density (g/cm3)         | 9.98018E-01| (rho)                                  |
+|------------------------------------------------------------------------------|
+|Total dissolved solutes option (itdsf3):                                      |
+|  [x] ( 0) Value (mg/kg.sol) | 0.00000E+00| (tdspkg)                          |
+|  [ ] ( 1) Value (mg/L)      | 0.00000E+00| (tdspl)                           |
+|------------------------------------------------------------------------------|
+|Electrical balancing option (iebal3):                                         |
+|  [ ] ( 0) No balancing is done                                               |
+|  [x] ( 1) Balance on species |Na+                     | (uebal)              |
+|------------------------------------------------------------------------------|
+|Default redox constraint (irdxc3):                                            |
+|  [ ] (-3) Use O2(g) line in the aqueous basis species block                  |
+|  [ ] (-2) pe (pe units)      | 0.00000E+00| (pei)                            |
+|  [ ] (-1) Eh (volts)         | 0.00000E+00| (ehi)                            |
+|  [ ] ( 0) Log fO2 (log bars) | 0.00000E+00| (fo2lgi)                         |
+|  [x] ( 1) Couple (aux. sp.)  | H2                     | (uredox)             |
+|------------------------------------------------------------------------------|
+|Aqueous Basis Species/Constraint Species        |Conc., etc. |Units/Constraint|
+| (uspeci(n)/ucospi(n))                          | (covali(n))|(ujf3(jflgi(n)))|
+|------------------------------------------------------------------------------|
+|H+                                              | 8.91250E+00|pH              |
+|CH4                                             | 3.74000E-04|Molarity        |
+|HCO3-                                           | 1.46600E-02|Molarity        |
+|SO4-2                                           | 1.78800E-02|Molarity        |
+|Cl-                                             | 5.43670E-01|Molarity        |
+|H2                                              | 9.82698E-10|Molarity        |
+|HS-                                             | 0.00000E+00|Molarity        |
+|B(OH)3                                          | 0.00000E+00|Molality        |
+|Ba+2                                            | 0.00000E+00|Molality        |
+|Ca+2                                            | 8.16589E-03|Molality        |
+|Fe+2                                            | 0.00000E+00|Molality        |
+|K+                                              | 1.22224E-02|Molality        |
+|Mg+2                                            | 4.94221E-02|Molality        |
+|Na+                                             | 4.56475E-01|Molality        |
+|SiO2                                            | 0.00000E+00|Molality        |
+|Sr+2                                            | 0.00000E+00|Molality        |
+|------------------------------------------------------------------------------|
+* Valid jflag strings (ujf3(jflgi(n))) are:                                    *
+*    Suppressed          Molality            Molarity                          *
+*    mg/L                mg/kg.sol           Alk., eq/kg.H2O                   *
+*    Alk., eq/L          Alk., eq/kg.sol     Alk., mg/L CaCO3                  *
+*    Alk., mg/L HCO3-    Log activity        Log act combo                     *
+*    Log mean act        pX                  pH                                *
+*    pHCl                pmH                 pmX                               *
+*    Hetero. equil.      Homo. equil.        Make non-basis                    *
+*------------------------------------------------------------------------------*
+|Create Ion Exchangers  | (net)                                                |
+|------------------------------------------------------------------------------|
+|Advisory: no exchanger creation blocks follow on this file.                   |
+|Option: on further processing (writing a PICKUP file or running XCON3 on the  |
+|present file), force the inclusion of at least one such block (qgexsh):       |
+|  [ ] (.true.)                                                                |
+|------------------------------------------------------------------------------|
+|Ion Exchanger Compositions      | (neti)                                      |
+|------------------------------------------------------------------------------|
+|Exchanger phase |None                    | (ugexpi(n))                        |
+|------------------------------------------------------------------------------|
+|->|Moles/kg.H2O    |  0.0000    | (cgexpi(n))                                 |
+|------------------------------------------------------------------------------|
+|->|Exchange site   |None    | (ugexji(j,n))                                   |
+|------------------------------------------------------------------------------|
+|--->|Exchange species        |Eq. frac.   | (this is a table header)          |
+|------------------------------------------------------------------------------|
+|--->|None                    | 0.00000E+00| (ugexsi(i,j,n), egexsi(i,j,n))    |
+|------------------------------------------------------------------------------|
+|Solid Solution Compositions     | (nxti)                                      |
+|------------------------------------------------------------------------------|
+|Solid Solution          |None                    | (usoli(n))                 |
+|------------------------------------------------------------------------------|
+|->|Component               |Mole frac.  | (this is a table header)            |
+|------------------------------------------------------------------------------|
+|->|None                    | 0.00000E+00| (umemi(i,n), xbari(i,n))            |
+|------------------------------------------------------------------------------|
+|Alter/Suppress Options  | (nxmod)                                             |
+|------------------------------------------------------------------------------|
+|Species                                         |Option          |Alter value |
+| (uxmod(n))                                     |(ukxm(kxmod(n)))| (xlkmod(n))|
+|------------------------------------------------------------------------------|
+|None                                            |None            | 0.00000E+00|
+|------------------------------------------------------------------------------|
+* Valid alter/suppress strings (ukxm(kxmod(n))) are:                           *
+*    Suppress            Replace             AugmentLogK                       *
+*    AugmentG                                                                  *
+*------------------------------------------------------------------------------*
+|Iopt Model Option Switches ("( 0)" marks default choices)                     |
+|------------------------------------------------------------------------------|
+|iopt(4) - Solid Solutions:                                                    |
+|  [ ] ( 0) Ignore                                                             |
+|  [x] ( 1) Permit                                                             |
+|------------------------------------------------------------------------------|
+|iopt(11) - Auto Basis Switching in pre-N-R Optimization:                      |
+|  [x] ( 0) Turn off                                                           |
+|  [ ] ( 1) Turn on                                                            |
+|------------------------------------------------------------------------------|
+|iopt(17) - PICKUP File Options:                                               |
+|  [ ] (-1) Don't write a PICKUP file                                          |
+|  [x] ( 0) Write a PICKUP file                                                |
+|------------------------------------------------------------------------------|
+|iopt(19) - Advanced EQ3NR PICKUP File Options:                                |
+|  [ ] ( 0) Write a normal EQ3NR PICKUP file                                   |
+|  [ ] ( 1) Write an EQ6 INPUT file with Quartz dissolving, relative rate law  |
+|  [ ] ( 2) Write an EQ6 INPUT file with Albite dissolving, TST rate law       |
+|  [x] ( 3) Write an EQ6 INPUT file with Fluid 1 set up for fluid mixing       |
+|------------------------------------------------------------------------------|
+|Iopg Activity Coefficient Option Switches ("( 0)" marks default choices)      |
+|------------------------------------------------------------------------------|
+|iopg(1) - Aqueous Species Activity Coefficient Model:                         |
+|  [ ] (-1) The Davies equation                                                |
+|  [x] ( 0) The B-dot equation                                                 |
+|  [ ] ( 1) Pitzer's equations                                                 |
+|  [ ] ( 2) HC + DH equations                                                  |
+|------------------------------------------------------------------------------|
+|iopg(2) - Choice of pH Scale (Rescales Activity Coefficients):                |
+|  [ ] (-1) "Internal" pH scale (no rescaling)                                 |
+|  [x] ( 0) NBS pH scale (uses the Bates-Guggenheim equation)                  |
+|  [ ] ( 1) Mesmer pH scale (numerically, pH = -log m(H+))                     |
+|------------------------------------------------------------------------------|
+|Iopr Print Option Switches ("( 0)" marks default choices)                     |
+|------------------------------------------------------------------------------|
+|iopr(1) - Print All Species Read from the Data File:                          |
+|  [x] ( 0) Don't print                                                        |
+|  [ ] ( 1) Print                                                              |
+|------------------------------------------------------------------------------|
+|iopr(2) - Print All Reactions:                                                |
+|  [x] ( 0) Don't print                                                        |
+|  [ ] ( 1) Print the reactions                                                |
+|  [ ] ( 2) Print the reactions and log K values                               |
+|  [ ] ( 3) Print the reactions, log K values, and associated data             |
+|------------------------------------------------------------------------------|
+|iopr(3) - Print the Aqueous Species Hard Core Diameters:                      |
+|  [x] ( 0) Don't print                                                        |
+|  [ ] ( 1) Print                                                              |
+|------------------------------------------------------------------------------|
+|iopr(4) - Print a Table of Aqueous Species Concentrations, Activities, etc.:  |
+|  [ ] (-3) Omit species with molalities < 1.e-8                               |
+|  [ ] (-2) Omit species with molalities < 1.e-12                              |
+|  [ ] (-1) Omit species with molalities < 1.e-20                              |
+|  [ ] ( 0) Omit species with molalities < 1.e-100                             |
+|  [x] ( 1) Include all species                                                |
+|------------------------------------------------------------------------------|
+|iopr(5) - Print a Table of Aqueous Species/H+ Activity Ratios:                |
+|  [ ] ( 0) Don't print                                                        |
+|  [ ] ( 1) Print cation/H+ activity ratios only                               |
+|  [x] ( 2) Print cation/H+ and anion/H+ activity ratios                       |
+|  [ ] ( 3) Print ion/H+ activity ratios and neutral species activities        |
+|------------------------------------------------------------------------------|
+|iopr(6) - Print a Table of Aqueous Mass Balance Percentages:                  |
+|  [ ] (-1) Don't print                                                        |
+|  [ ] ( 0) Print those species comprising at least 99% of each mass balance   |
+|  [x] ( 1) Print all contributing species                                     |
+|------------------------------------------------------------------------------|
+|iopr(7) - Print Tables of Saturation Indices and Affinities:                  |
+|  [ ] (-1) Don't print                                                        |
+|  [x] ( 0) Print, omitting those phases undersaturated by more than 10 kcal   |
+|  [ ] ( 1) Print for all phases                                               |
+|------------------------------------------------------------------------------|
+|iopr(8) - Print a Table of Fugacities:                                        |
+|  [ ] (-1) Don't print                                                        |
+|  [x] ( 0) Print                                                              |
+|------------------------------------------------------------------------------|
+|iopr(9) - Print a Table of Mean Molal Activity Coefficients:                  |
+|  [x] ( 0) Don't print                                                        |
+|  [ ] ( 1) Print                                                              |
+|------------------------------------------------------------------------------|
+|iopr(10) - Print a Tabulation of the Pitzer Interaction Coefficients:         |
+|  [ ] ( 0) Don't print                                                        |
+|  [ ] ( 1) Print a summary tabulation                                         |
+|  [x] ( 2) Print a more detailed tabulation                                   |
+|------------------------------------------------------------------------------|
+|iopr(17) - PICKUP file format ("W" or "D"):                                   |
+|  [x] ( 0) Use the format of the INPUT file                                   |
+|  [ ] ( 1) Use "W" format                                                     |
+|  [ ] ( 2) Use "D" format                                                     |
+|------------------------------------------------------------------------------|
+|Iodb Debugging Print Option Switches ("( 0)" marks default choices)           |
+|------------------------------------------------------------------------------|
+|iodb(1) - Print General Diagnostic Messages:                                  |
+|  [x] ( 0) Don't print                                                        |
+|  [ ] ( 1) Print Level 1 diagnostic messages                                  |
+|  [ ] ( 2) Print Level 1 and Level 2 diagnostic messages                      |
+|------------------------------------------------------------------------------|
+|iodb(3) - Print Pre-Newton-Raphson Optimization Information:                  |
+|  [x] ( 0) Don't print                                                        |
+|  [ ] ( 1) Print summary information                                          |
+|  [ ] ( 2) Print detailed information (including the beta and del vectors)    |
+|  [ ] ( 3) Print more detailed information (including matrix equations)       |
+|  [ ] ( 4) Print most detailed information (including activity coefficients)  |
+|------------------------------------------------------------------------------|
+|iodb(4) - Print Newton-Raphson Iteration Information:                         |
+|  [x] ( 0) Don't print                                                        |
+|  [ ] ( 1) Print summary information                                          |
+|  [ ] ( 2) Print detailed information (including the beta and del vectors)    |
+|  [ ] ( 3) Print more detailed information (including the Jacobian)           |
+|  [ ] ( 4) Print most detailed information (including activity coefficients)  |
+|------------------------------------------------------------------------------|
+|iodb(6) - Print Details of Hypothetical Affinity Calculations:                |
+|  [x] ( 0) Don't print                                                        |
+|  [ ] ( 1) Print summary information                                          |
+|  [ ] ( 2) Print detailed information                                         |
+|------------------------------------------------------------------------------|
+|Numerical Parameters                                                          |
+|------------------------------------------------------------------------------|
+| Beta convergence tolerance      | 0.00000E+00| (tolbt)                       |
+| Del convergence tolerance       | 0.00000E+00| (toldl)                       |
+| Max. Number of N-R Iterations   |   0        | (itermx)                      |
+|------------------------------------------------------------------------------|
+|Ordinary Basis Switches (for numerical purposes only)    | (nobswt)           |
+|------------------------------------------------------------------------------|
+|Replace |None                                            | (uobsw(1,n))       |
+|   with |None                                            | (uobsw(2,n))       |
+|------------------------------------------------------------------------------|
+|Sat. flag tolerance     | 0.00000E+00| (tolspf)                               |
+|------------------------------------------------------------------------------|
+|Aq. Phase Scale Factor  | 1.00000E+00| (scamas)                               |
+|------------------------------------------------------------------------------|
+|End of problem                                                                |
+|------------------------------------------------------------------------------|
+
+   Done reading problem   1.
+
+
+ The redox basis species is O2(g).
+
+ * Note - (EQ3NR/eq3nr) The calculated pressure is   1.0000     bars,
+       less than the 1.013-bar steam-saturation curve value
+       of   1.0132     bars.
+
+ The activity coefficients of aqueous species will be
+ calculated using the B-dot equation.
+
+
+ Temperature=  21.00 C
+
+
+ jpres3=    2 (Pressure option switch)
+
+   Pressure=   1.0000     bars (specified value)
+   Data file reference curve pressure=   1.0000     bars
+   Pressure difference=   0.0000     bars
+
+
+       --- Numbers of Phases, Species, and Groups Thereof---
+
+       Entity               Date Base    Dimension   Current Problem
+
+   Chemical Elements             96          96          10
+   Basis Species                189         199          19
+   Phases                       218         241          20
+   Species                     1076        1567          68
+   Aqueous Species              795         795          44
+   Pure Minerals                186         186          16
+   Pure Liquids                   1           2           1
+   Gas Species                   16          16           5
+   Solid Soutions                29          29           1
+
+
+ iopt(1)=   0 (Used only by EQ6)
+ iopt(2)=   0 (Used only by EQ6)
+ iopt(3)=   0 (Used only by EQ6)
+ iopt(4)=   1 (Solid solutions)
+ iopt(5)=   0 (Used only by EQ6)
+ iopt(6)=   0 (Used only by EQ6)
+ iopt(7)=   0 (Not used)
+ iopt(8)=   0 (Not used)
+ iopt(9)=   0 (Not used)
+ iopt(10)=  0 (Not used)
+ iopt(11)=  0 (Auto basis switching, in pre-Newton-Raphson optimization)
+ iopt(12)=  0 (Used only by EQ6)
+ iopt(13)=  0 (Not used)
+ iopt(14)=  0 (Not used)
+ iopt(15)=  0 (Used only by EQ6)
+ iopt(16)=  0 (Not used)
+ iopt(17)=  0 (pickup file options)
+ iopt(18)=  0 (Used only by EQ6)
+ iopt(19)=
+
+   iopg(1)=   0 (Aqueous species activity coefficient model)
+   iopg(2)=   0 (pH scale)
+
+
+ iopr(1)=   0 (List all species)
+ iopr(2)=   0 (List all reactions)
+ iopr(3)=   0 (List HC diameters)
+ iopr(4)=   1 (Aqueous species concentration print cut-off)
+ iopr(5)=   2 (Ion/H+ activity ratios)
+ iopr(6)=   1 (Mass balance percentages)
+ iopr(7)=   0 (Affinity print cut-off)
+ iopr(8)=   0 (Fugacities)
+ iopr(9)=   0 (Mean molal activity coefficients)
+ iopr(10)=  2 (Pitzer coefficients tabulation)
+ iopr(11)=  0 (Not used)
+ iopr(12)=  0 (Not used)
+ iopr(13)=  0 (Not used)
+ iopr(14)=  0 (Not used)
+ iopr(15)=  0 (Not used)
+ iopr(16)=  0 (Not used)
+ iopr(17)=  0 (pickup file format)
+
+
+   iodb(1)=   0 (General diagnostics)
+   iodb(2)=   0 (Used only by EQ6)
+   iodb(3)=   0 (pre-Newton-Raphson optimization iterations)
+   iodb(4)=   0 (Newton-Raphson iterations)
+   iodb(5)=   0 (Used only by EQ6)
+   iodb(6)=   0 (Hypothetical affinity iterations)
+   iodb(7)=   0 (Used only by EQ6)
+
+
+ irdxc3=    1 (Default redox constraint switch)
+
+   The default redox state is constrained by the
+   H2/H2O couple.
+
+
+ iebal3=    1 (Electrical balancing option switch)
+
+   The species Na+ will be adjusted to
+   achieve electrical balance.
+
+
+ Solution density =  0.99802 g/ml
+
+
+ itdsf3=    0 (Total dissolved solutes option switch)
+
+   Total dissolved salts =       0.00 mg/kg.sol
+
+
+ tolbt  =  1.00000E-06 (convergence tolerance on residual functions)
+ toldl  =  1.00000E-06 (convergence tolerance on correction terms)
+ tolspf =  5.00000E-05 (saturation print flag tolerance, does not affect
+                         convergence)
+
+
+ itermx = 200 (maximum number of iterations)
+
+
+ scamas =  1.00000E+00 (scale factor for aqueous solution
+                         mass written on the pickup file)
+
+
+                     --- Original Input Constraints ---
+
+     Species                    coval   jflag   Type of Input
+
+  H+                         8.91250E+00  20  pH
+  CH4                        3.74000E-04   1  Total molarity
+  HCO3-                      1.46600E-02   1  Total molarity
+  SO4-2                      1.78800E-02   1  Total molarity
+  Cl-                        5.43670E-01   1  Total molarity
+  H2                         9.82698E-10   1  Total molarity
+  Ca+2                       8.16589E-03   0  Total molality
+  K+                         1.22224E-02   0  Total molality
+  Mg+2                       4.94221E-02   0  Total molality
+  Na+                        4.56475E-01   0  Total molality
+
+
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+
+                     --- Modified Input Constraints ---
+
+     Species                    coval   jflag   Type of Input
+
+  H2O                        0.00000E+00   0  Total molality
+  H+                         8.91250E+00  20  pH
+  Na+                        4.56475E-01   0  Total molality
+  K+                         1.22224E-02   0  Total molality
+  Mg+2                       4.94221E-02   0  Total molality
+  Ca+2                       8.16589E-03   0  Total molality
+  HCO3-                      1.46891E-02   0  Total molality
+  SO4-2                      1.79155E-02   0  Total molality
+  Cl-                        5.44750E-01   0  Total molality
+  CH4                        3.74743E-04   0  Total molality
+  O2(g)                      0.00000E+00   0  Log fO2
+  O2                                      30  Make non-basis
+  OH-                                     30  Make non-basis
+  ClO3-                                   30  Make non-basis
+  H2                         9.84650E-10   0  Total molality
+  ClO4-                                   30  Make non-basis
+  H2O2                                    30  Make non-basis
+  ClO-                                    30  Make non-basis
+  ClO2-                                   30  Make non-basis
+
+
+ Electrical balance will be achieved by adjusting
+   the concentration of Na+.
+
+
+                     --- Inactive Species ---
+
+    None
+
+
+ - - BEGIN ITERATIVE CALCULATIONS  - - - - - - - - - - - - - - - - - - - - - -
+
+
+ Starting Pre-Newton-Raphson Optimization.
+
+             Completed pass   1 in   3 cycles.
+
+   Done. Optimization ended within requested limits.
+
+
+ Starting hybrid Newton-Raphson iteration.
+
+   Done. Hybrid Newton-Raphson iteration converged in   4 iterations.
+
+
+ * Warning - (EQ3NR/eq3nr) The calculated density of 1.0230 g/mL
+       differs from the input file/default value of 0.99802 g/mL
+       by more than 1%. The calculated value will be used
+       in subsequent calculations.
+
+ * Warning - (EQ3NR/eq3nr) The calculated TDS of 33620. mg/kg.sol
+       differs from the input file/default value of 0.0000 mg/kg.sol.
+       The calculated value will be used in subsequent calculations.
+
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+
+           --- Elemental Composition of the Aqueous Solution ---
+
+   Element        mg/L       mg/kg.sol    Molarity     Molality
+
+     O         8.79788E+05  8.60034E+05  5.49888E+01  5.56242E+01
+     H         1.10632E+05  1.08148E+05  1.09761E+02  1.11029E+02
+     Na        1.07265E+04  1.04857E+04  4.66578E-01  4.71969E-01
+     K         4.72417E+02  4.61809E+02  1.20828E-02  1.22224E-02
+     Mg        1.18748E+03  1.16082E+03  4.88576E-02  4.94221E-02
+     Ca        3.23550E+02  3.16286E+02  8.07262E-03  8.16589E-03
+     Cjivp     1.74416E+02  1.70499E+02  1.45213E-02  1.46891E-02
+     Sjvip     5.67811E+02  5.55061E+02  1.77109E-02  1.79155E-02
+     Cl        1.90924E+04  1.86637E+04  5.38527E-01  5.44750E-01
+     Cjivn     4.44962E+00  4.34971E+00  3.70462E-04  3.74743E-04
+
+
+           --- Numerical Composition of the Aqueous Solution ---
+
+   Species                    mg/L       mg/kg.sol    Molarity     Molality
+
+ H2O                       9.88578E+05  9.66381E+05  5.48744E+01  5.55084E+01
+ H+                       -4.08308E+00 -3.99140E+00 -4.05092E-03 -4.09773E-03
+ Na+                       1.07265E+04  1.04857E+04  4.66578E-01  4.71969E-01
+ K+                        4.72417E+02  4.61809E+02  1.20828E-02  1.22224E-02
+ Mg+2                      1.18748E+03  1.16082E+03  4.88576E-02  4.94221E-02
+ Ca+2                      3.23550E+02  3.16286E+02  8.07262E-03  8.16589E-03
+ HCO3-                     8.86050E+02  8.66155E+02  1.45213E-02  1.46891E-02
+ SO4-2                     1.70126E+03  1.66306E+03  1.77109E-02  1.79155E-02
+ Cl-                       1.90924E+04  1.86637E+04  5.38527E-01  5.44750E-01
+ CH4                       5.94324E+00  5.80979E+00  3.70462E-04  3.74743E-04
+ O2(g)                     6.91991E-50  6.76454E-50  2.16255E-54  2.18754E-54
+ H2                        1.96226E-06  1.91820E-06  9.73403E-10  9.84650E-10
+
+   Some of the above data may not be physically significant.
+
+
+           --- Sensible Composition of the Aqueous Solution ---
+
+   Species                    mg/L       mg/kg.sol    Molarity     Molality
+
+ OH-                       6.88954E+01  6.73484E+01 -4.05092E-03  4.09773E-03
+ Na+                       1.07265E+04  1.04857E+04  4.66578E-01  4.71969E-01
+ K+                        4.72417E+02  4.61809E+02  1.20828E-02  1.22224E-02
+ Mg+2                      1.18748E+03  1.16082E+03  4.88576E-02  4.94221E-02
+ Ca+2                      3.23550E+02  3.16286E+02  8.07262E-03  8.16589E-03
+ HCO3-                     8.86050E+02  8.66155E+02  1.45213E-02  1.46891E-02
+ SO4-2                     1.70126E+03  1.66306E+03  1.77109E-02  1.79155E-02
+ Cl-                       1.90924E+04  1.86637E+04  5.38527E-01  5.44750E-01
+ CH4                       5.94324E+00  5.80979E+00  3.70462E-04  3.74743E-04
+ H2                        1.96226E-06  1.91820E-06  9.73403E-10  9.84650E-10
+
+   The above data have physical significance, but some may be
+   inconsistent with certain analytical methods or reporting schemes.
+
+
+
+                    Oxygen fugacity= 1.64729E-73 bars
+                Log oxygen fugacity= -72.783
+
+                  Activity of water= 0.98222
+              Log activity of water= -7.79189E-03
+
+             Mole fraction of water= 0.98081
+         Log mole fraction of water= -8.41551E-03
+
+      Activity coefficient of water= 1.0014
+  Log activity coefficient of water= 6.23618E-04
+
+                Osmotic coefficient= 0.91695
+ Stoichiometric osmotic coefficient= 0.88635
+
+                  Sum of molalities= 1.0861
+   Sum of stoichiometric molalities= 1.1236
+
+                 Ionic strength (I)= 0.61481 molal
+      Stoichiometric ionic strength= 0.67487 molal
+
+                Ionic asymmetry (J)= 3.34272E-02 molal
+     Stoichiometric ionic asymmetry= 4.10384E-02 molal
+
+                       Solvent mass= 1000.0 g
+                 Solutes (TDS) mass= 34.789 g
+              Aqueous solution mass= 1034.8 g
+
+            Aqueous solution volume= 1.0116 L
+
+                   Solvent fraction= 0.96638 kg.H2O/kg.sol
+                    Solute fraction= 3.36196E-02 kg.tds/kg.sol
+
+      Total dissolved solutes (TDS)= 33620. mg/kg.sol
+                                TDS= 34392. mg/L
+                                TDS= 34.392 g/L
+
+                   Solution density= 1.0230 g/mL
+                   Solution density= 1023.0 g/L
+
+                  Molarity/molality= 0.98858 kg.H2O/L
+                  Molality/molarity= 1.0116 L/kg.H2O
+
+
+           --- The pH, Eh, pe-, and Ah on various pH scales ---
+
+                               pH     Eh, volts        pe-       Ah, kcal
+
+ NBS pH scale                8.9125    -0.3494    -5.9875E+00     -8.0591
+ Mesmer pH (pmH) scale       8.8002    -0.3429    -5.8752E+00     -7.9080
+
+
+      pcH=      8.8052
+     pHCl=      9.3766
+
+
+   The single ion activities and activity coefficients listed below
+   are consistent with the NBS pH scale.
+
+
+           --- HCO3-CO3-OH Total Alkalinity ---
+
+                 1.06187E-02 eq/kg.H2O
+                 1.04974E-02 eq/L
+                  513.08     mg/kg.sol CaCO3
+                  625.55     mg/kg.sol HCO3-
+                  524.87     mg/L CaCO3
+                  639.92     mg/L HCO3-
+
+
+           --- Extended Total Alkalinity ---
+
+                 1.06187E-02 eq/kg.H2O
+                 1.04974E-02 eq/L
+                  513.08     mg/kg.sol CaCO3
+                  625.55     mg/kg.sol HCO3-
+                  524.87     mg/L CaCO3
+                  639.92     mg/L HCO3-
+
+
+           --- Electrical Balance Totals ---
+
+                                  eq/kg.H2O
+
+        Sigma(mz) cations=     5.5908541594E-01
+         Sigma(mz) anions=    -5.5908541593E-01
+             Total charge=     1.1181708319E+00
+              Mean charge=     5.5908541593E-01
+         Charge imbalance=     6.3203886569E-12
+
+
+         The electrical imbalance is:
+
+              0.0000 per cent of the total charge
+              0.0000 per cent of the mean charge
+
+
+      --- Electrical Balancing on Na+ ---
+
+                 mg/L          mg/kg.sol       Molality
+
+     Input    10374.3872      10141.4427    4.5647500000E-01
+     Final    10726.5259      10485.6746    4.7196917084E-01
+     Adj        352.1387        344.2319    1.5494170842E-02
+
+
+                --- Ion-H+ Activity Ratios ---
+
+   Log ( a(Na+) / a(H+)xx 1 )              =    8.37892
+   Log ( a(K+) / a(H+)xx 1 )               =    6.77717
+   Log ( a(Mg+2) / a(H+)xx 2 )             =   15.87521
+   Log ( a(Ca+2) / a(H+)xx 2 )             =   15.00460
+   Log ( a(HCO3-) x a(H+)xx 1 )            =  -11.10242
+   Log ( a(SO4-2) x a(H+)xx 2 )            =  -20.54892
+   Log ( a(Cl-) x a(H+)xx 1 )              =   -9.37658
+   Log ( a(OH-) x a(H+)xx 1 )              =  -14.13699
+   Log ( a(ClO3-) x a(H+)xx 1 )            = -140.30992
+   Log ( a(ClO4-) x a(H+)xx 1 )            = -176.53854
+   Log ( a(ClO-) x a(H+)xx 1 )             =  -62.46039
+   Log ( a(ClO2-) x a(H+)xx 1 )            = -108.40561
+
+
+
+                --- Distribution of Aqueous Solute Species ---
+
+    Species                  Molality    Log Molality   Log Gamma  Log Activity
+
+ Cl-                        5.2356E-01      -0.2810      -0.1830      -0.4641
+ Na+                        4.5174E-01      -0.3451      -0.1885      -0.5336
+ Mg+2                       3.8042E-02      -1.4197      -0.5301      -1.9498
+ NaCl                       1.6366E-02      -1.7861       0.0000      -1.7861
+ K+                         1.2068E-02      -1.9184      -0.2170      -2.1353
+ SO4-2                      1.0057E-02      -1.9975      -0.7264      -2.7239
+ HCO3-                      9.2176E-03      -2.0354      -0.1545      -2.1899
+ Ca+2                       6.5319E-03      -2.1850      -0.6354      -2.8204
+ MgCl+                      4.3431E-03      -2.3622      -0.1885      -2.5507
+ NaSO4-                     3.8622E-03      -2.4132      -0.1545      -2.5677
+ MgSO4                      3.4897E-03      -2.4572       0.0000      -2.4572
+ MgCO3                      2.3221E-03      -2.6341       0.0000      -2.6341
+ MgHCO3+                    1.2046E-03      -2.9191      -0.1885      -3.1076
+ CO3-2                      1.0894E-03      -2.9628      -0.6796      -3.6424
+ CaCO3                      6.7202E-04      -3.1726       0.0000      -3.1726
+ CaCl+                      3.9400E-04      -3.4045      -0.1885      -3.5930
+ CH4                        3.7474E-04      -3.4263       0.0000      -3.4263
+ CaSO4                      3.5874E-04      -3.4452       0.0000      -3.4452
+ CaHCO3+                    1.6705E-04      -3.7772      -0.1885      -3.9656
+ KSO4-                      1.4757E-04      -3.8310      -0.1545      -3.9856
+ CaCl2                      4.2048E-05      -4.3763       0.0000      -4.3763
+ MgOH+                      2.0454E-05      -4.6892      -0.1885      -4.8777
+ CO2                        1.6309E-05      -4.7876       0.0621      -4.7254
+ OH-                        8.7767E-06      -5.0567      -0.1678      -5.2245
+ KCl                        6.5689E-06      -5.1825       0.0000      -5.1825
+ NaOH                       1.0765E-06      -5.9680       0.0000      -5.9680
+ CaOH+                      1.7967E-07      -6.7455      -0.1885      -6.9340
+ KOH                        1.5069E-08      -7.8219       0.0000      -7.8219
+ H+                         1.5842E-09      -8.8002      -0.1123      -8.9125
+ H2                         9.8465E-10      -9.0067       0.0621      -8.9446
+ HSO4-                      2.8172E-10      -9.5502      -0.1545      -9.7047
+ HCl                        8.6183E-11     -10.0646       0.0000     -10.0646
+ KHSO4                      4.3326E-16     -15.3633       0.0000     -15.3633
+ ClO-                       4.0424E-54     -53.3934      -0.1545     -53.5479
+ H2O2                       1.9980E-55     -54.6994       0.0000     -54.6994
+ HClO                       1.3244E-55     -54.8780       0.0000     -54.8780
+ HO2-                       4.0638E-58     -57.3911      -0.1545     -57.5456
+ O2                         1.9330E-76     -75.7138       0.0621     -75.6516
+ ClO2-                      4.5859-100     -99.3386      -0.1545     -99.4931
+ HClO2                      3.4641-107    -106.4604       0.0000    -106.4604
+ ClO3-                      5.8939-132    -131.2296      -0.1678    -131.3974
+ ClO4-                      3.4817-168    -167.4582      -0.1678    -167.6260
+ O2(g)                      0.0000E+00  -99999.0000       0.0000     -72.7832
+
+
+
+      --- Species by Contribution to Aqueous Mass Balances ---
+
+
+ Species Accounting for Total Aqueous Na+
+
+     Species                   Factor    Molality     Per Cent
+
+   Na+                          1.00    4.5174E-01     95.71
+   NaCl                         1.00    1.6366E-02      3.47
+   NaSO4-                       1.00    3.8622E-03    8.183E-01
+   NaOH                         1.00    1.0765E-06    2.281E-04
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+   Total                                4.7197E-01    100.00
+
+
+ Species Accounting for Total Aqueous K+
+
+     Species                   Factor    Molality     Per Cent
+
+   K+                           1.00    1.2068E-02     98.74
+   KSO4-                        1.00    1.4757E-04      1.21
+   KCl                          1.00    6.5689E-06    5.374E-02
+   KOH                          1.00    1.5069E-08    1.233E-04
+   KHSO4                        1.00    4.3326E-16    3.545E-12
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+   Total                                1.2222E-02    100.00
+
+
+ Species Accounting for Total Aqueous Mg+2
+
+     Species                   Factor    Molality     Per Cent
+
+   Mg+2                         1.00    3.8042E-02     76.97
+   MgCl+                        1.00    4.3431E-03      8.79
+   MgSO4                        1.00    3.4897E-03      7.06
+   MgCO3                        1.00    2.3221E-03      4.70
+   MgHCO3+                      1.00    1.2046E-03      2.44
+   MgOH+                        1.00    2.0454E-05    4.139E-02
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+   Total                                4.9422E-02    100.00
+
+
+ Species Accounting for Total Aqueous Ca+2
+
+     Species                   Factor    Molality     Per Cent
+
+   Ca+2                         1.00    6.5319E-03     79.99
+   CaCO3                        1.00    6.7202E-04      8.23
+   CaCl+                        1.00    3.9400E-04      4.82
+   CaSO4                        1.00    3.5874E-04      4.39
+   CaHCO3+                      1.00    1.6705E-04      2.05
+   CaCl2                        1.00    4.2048E-05    5.149E-01
+   CaOH+                        1.00    1.7967E-07    2.200E-03
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+   Total                                8.1659E-03    100.00
+
+
+ Species Accounting for Total Aqueous HCO3-
+
+     Species                   Factor    Molality     Per Cent
+
+   HCO3-                        1.00    9.2176E-03     62.75
+   MgCO3                        1.00    2.3221E-03     15.81
+   MgHCO3+                      1.00    1.2046E-03      8.20
+   CO3-2                        1.00    1.0894E-03      7.42
+   CaCO3                        1.00    6.7202E-04      4.57
+   CaHCO3+                      1.00    1.6705E-04      1.14
+   CO2                          1.00    1.6309E-05    1.110E-01
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+   Total                                1.4689E-02    100.00
+
+
+ Species Accounting for Total Aqueous SO4-2
+
+     Species                   Factor    Molality     Per Cent
+
+   SO4-2                        1.00    1.0057E-02     56.14
+   NaSO4-                       1.00    3.8622E-03     21.56
+   MgSO4                        1.00    3.4897E-03     19.48
+   CaSO4                        1.00    3.5874E-04      2.00
+   KSO4-                        1.00    1.4757E-04    8.237E-01
+   HSO4-                        1.00    2.8172E-10    1.572E-06
+   KHSO4                        1.00    4.3326E-16    2.418E-12
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+   Total                                1.7916E-02    100.00
+
+
+ Species Accounting for Total Aqueous Cl-
+
+     Species                   Factor    Molality     Per Cent
+
+   Cl-                          1.00    5.2356E-01     96.11
+   NaCl                         1.00    1.6366E-02      3.00
+   MgCl+                        1.00    4.3431E-03    7.973E-01
+   CaCl+                        1.00    3.9400E-04    7.233E-02
+   CaCl2                        2.00    4.2048E-05    1.544E-02
+   KCl                          1.00    6.5689E-06    1.206E-03
+   HCl                          1.00    8.6183E-11    1.582E-08
+   ClO-                         1.00    4.0424E-54    7.421E-52
+   HClO                         1.00    1.3244E-55    2.431E-53
+   ClO2-                        1.00    4.5859-100    8.418E-98
+   HClO2                        1.00    3.4641-107    6.359-105
+   ClO3-                        1.00    5.8939-132    1.082-129
+   ClO4-                        1.00    3.4817-168    6.391-166
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+   Total                                5.4475E-01    100.00
+
+
+ Species Accounting for Total Aqueous CH4
+
+     Species                   Factor    Molality     Per Cent
+
+   CH4                          1.00    3.7474E-04    100.00
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+   Total                                3.7474E-04    100.00
+
+
+ Species Accounting for Total Aqueous H2
+
+     Species                   Factor    Molality     Per Cent
+
+   H2                           1.00    9.8465E-10    100.00
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+   Total                                9.8465E-10    100.00
+
+
+
+                --- Aqueous Redox Reactions ---
+
+   Couple                           Eh, volts      pe-      log fO2   Ah, kcal
+
+ DEFAULT                             -0.349   -5.9875E+00   -72.783    -8.059
+ H2/H2O                              -0.349   -5.9875E+00   -72.783    -8.059
+
+    Couples required to satisfy the default redox constraint are not listed.
+
+
+
+      --- Saturation States of Aqueous Reactions Not Fixed at Equilibrium ---
+
+   Reaction                           Log Q/K    Affinity, kcal
+
+ H2/H2O                                0.00000      0.00000
+
+
+
+           --- Saturation States of Pure Solids ---
+
+       Phase                      Log Q/K    Affinity, kcal
+
+     anhydrite                    -1.27992     -1.72275
+     halite                       -2.57346     -3.46383
+     huntite                       7.51485     10.11485     SSATD
+     hydromagnesite                3.35082      4.51014     SSATD
+     nesquehonite                 -0.33179     -0.44658
+     sylvite                      -3.40261     -4.57985
+     brucite                      -0.70378     -0.94727
+     calcite                       1.99308      2.68265     SSATD
+     dolomite                      6.02007      8.10291     SSATD
+     magnesite                     2.37389      3.19521     SSATD
+     periclase                    -5.82578     -7.84140
+     aragonite                     1.84848      2.48802     SSATD
+     artinite                      0.64244      0.86471     SSATD
+     gypsum                       -1.11531     -1.50118
+
+        Phases with affinities less than -10 kcal are not listed.
+
+
+
+           --- Saturation States of Pure Liquids ---
+
+       Phase                      Log Q/K    Affinity, kcal
+
+     H2O                          -0.00779     -0.01049
+
+        Phases with affinities less than -10 kcal are not listed.
+
+
+
+           --- Saturation States of Solid Solutions ---
+
+       Phase                      Log Q/K    Affinity, kcal
+
+     None
+
+        Phases with affinities less than -10 kcal are not listed.
+
+
+           --- Summary of Saturated and Supersaturated Phases ---
+
+                There are no saturated phases.
+                There are    7 supersaturated phases.
+
+
+                --- Saturation States of Hypothetical Solid Solutions ---
+
+
+                --- carbonate-calcite ---
+
+   Ideal solution
+
+    Component                    x           Log x   Log lambda  Log activity
+
+ calcite                     2.9383E-01     -0.5319      0.0000     -0.5319
+ magnesite                   7.0617E-01     -0.1511      0.0000     -0.1511
+
+
+    Mineral                       Log Q/K         Aff, kcal    State
+
+ carbonate-calcite                   2.5250          3.3986   SSATD
+   calcite                           2.5250          3.3986   SSATD
+   magnesite                         2.5250          3.3986   SSATD
+
+
+                     --- Fugacities ---
+
+     Gas                     Log Fugacity    Fugacity
+
+   CH4(g)                       -0.53837    2.89490E-01
+   H2O(g)                       -1.69829    2.00313E-02
+   CO2(g)                       -3.30563    4.94736E-04
+   H2(g)                        -5.84988    1.41294E-06
+   O2(g)                       -72.78323    1.64729E-73
+
+
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+
+ The pickup file has been written.
+
+ No further input found.
+
+
+          Start time = 14:00:26  10Dec2026
+            End time = 14:00:26  10Dec2026
+
+           Run time =   0.00     seconds
+
+ Normal exit
