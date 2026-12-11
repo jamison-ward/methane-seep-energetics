@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite both the paper and this repository."
 title: "Methane Seep Energetics"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-11"
 authors:
 - family-names: "Ward"
   given-names: "Jamison M."
   orcid: "https://orcid.org/0000-0003-0949-5436"
   affiliation: "Massachusetts Institute of Technology, Woods Hole Oceanographic Institution"
-doi: 10.5281/zenodo.25106419
+doi: 10.5281/zenodo.25106418
 license: MIT
 repository-code: "https://github.com/jamison-ward/methane-seep-energetics"
