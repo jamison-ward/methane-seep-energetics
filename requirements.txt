@@ -1,0 +1,7 @@
+# Versions used for the results in Ward et al. (2026).
+# Run on the WORM Portal in 12/2026. Confirm names against the WORM-Library README.
+python 3.12.16
+aqequil==1.6.1
+pychnosz==1.5.5
+numpy==2.5.2
+pandas==3.0.5
