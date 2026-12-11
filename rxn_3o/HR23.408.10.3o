@@ -15,7 +15,7 @@
  included in the EQ3/6 software transmittal package.
 
 
- Run  14:16:57  10Dec2026
+ Run  09:03:38  11Dec2026
 
 
  Reading the data1 file header section ...
@@ -941,9 +941,9 @@
  No further input found.
 
 
-          Start time = 14:16:57  10Dec2026
-            End time = 14:16:57  10Dec2026
+          Start time = 09:03:38  11Dec2026
+            End time = 09:03:38  11Dec2026
 
-           Run time =  0.117E-01 seconds
+           Run time =   0.00     seconds
 
  Normal exit

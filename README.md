@@ -8,7 +8,7 @@ Citation
 
 description
 
-## License
+## Licenses
 - Code: MIT License (see `LICENSE`)
 - Data, results, figures: CC BY 4.0 (see `LICENSE-data.txt`)
 

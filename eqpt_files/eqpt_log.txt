@@ -13,7 +13,7 @@
  included in the EQ3/6 software transmittal package.
 
 
- Run  14:39:33  10Dec2026
+ Run  09:26:10  11Dec2026
 
 
            Number of elements =    96
@@ -1287,9 +1287,9 @@
  No warnings were encountered.
 
 
-          Start time = 14:39:33  10Dec2026
-            End time = 14:39:33  10Dec2026
+          Start time = 09:26:10  11Dec2026
+            End time = 09:26:10  11Dec2026
 
-           Run time =  0.820E-01 seconds
+           Run time =  0.781E-01 seconds
 
  Normal exit
