@@ -43,7 +43,7 @@ These are git-ignored and regenerated on each run. (Raw outputs for the publishe
 If you use this code or data, please cite:
 
 1. The paper: (paper BibTeX placeholder)
-2. This repository: Ward, J. M. (2026). Methane Seep Energetics (v1.0.0). Zenodo. https://doi.org/[Zenodo DOI]
+2. This repository: Ward, J. M. (2026). Methane Seep Energetics (Version v1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25106419
 
 GitHub's "Cite this repository" button uses `CITATION.cff`.
 
