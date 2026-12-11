@@ -1,0 +1,3 @@
+Sample,Temperature,Pressure,H+,CH4,HCO3-,SO4-2,Cl-,H2,HS-,B(OH)3,Ba+2,Ca+2,Fe+2,K+,Mg+2,Na+,SiO2,Sr+2
+ID,degC,bar,pH,Molarity,Molarity,Molarity,Molarity,Molarity,Molarity,Molality,Molality,Molality,Molality,Molality,Molality,Molality,Molality,Molality
+HR23-052-1,21,1,6.8898,0.000734,0.02195,0.00644,0.53814,9.44375E-10,,,,0.008165888,,0.01222243,0.04942215,0.456475421,,

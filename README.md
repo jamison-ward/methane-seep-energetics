@@ -5,7 +5,7 @@
 Code and data supporting: (paper BibTeX placeholder)
 Paper DOI: (paper DOI placeholder)
 
-## About
+## Overview
 
 This repository contains code to calculate the thermodynamic favorability of methanogenesis and anaerobic 
 oxidation of methane (AOM) microbial metabolisms under the geochemical conditions measured in pore fluids 
@@ -22,10 +22,10 @@ Please see `requirements.txt` for required packages and versions.
 
 1. Log in to the WORM Portal at https://worm-portal.asu.edu/jupyter.
 2. Upload or clone this repository into your workspace.
-3. Open `notebooks/Methane-Seep-pH-Calculations.ipynb`. Run the first code cell to check package
+3. Open `Methane-Seep-pH-Calculations.ipynb`. Run the first code cell to check package
    versions.
 4. Run the remaining cells in order.
-5. Open `notebooks/Methane-Seep-Energy-Calculations.ipynb`. Run the first code cell to check package
+5. Open `Methane-Seep-Energy-Calculations.ipynb`. Run the first code cell to check package
    versions.
 6. Run the remaining cells in order.
 
@@ -34,12 +34,15 @@ on 2026-12-11 with the versions listed in `requirements.txt`. The Portal's
 software is updated over time (see its changelog), so newer versions may 
 produce slightly different results.
 
+Running these notebooks creates intermediate EQ3/6 folders (rxn_3i/, rxn_3o/, rxn_6i/, eqpt_files/, etc.).
+These are git-ignored and regenerated on each run. (Raw outputs for the published results are archived at Zenodo / not retained.)
+
 ## How to Cite
 
 If you use this code or data, please cite:
 
-    1. The paper: (paper BibTeX placeholder)
-    2. This repository: Ward, J. M. (2026). Methane Seep Energetics (v1.0.0). Zenodo. https://doi.org/[Zenodo DOI]
+1. The paper: (paper BibTeX placeholder)
+2. This repository: Ward, J. M. (2026). Methane Seep Energetics (v1.0.0). Zenodo. https://doi.org/[Zenodo DOI]
 
 GitHub's "Cite this repository" button uses `CITATION.cff`.
 
@@ -52,7 +55,7 @@ GitHub's "Cite this repository" button uses `CITATION.cff`.
 
 Calculations were run on the WORM Portal (https://worm-portal.asu.edu)
 with AqEquil [1.6.1] (which runs EQ3/6) and pyCHNOSZ [1.5.5] using the
-thermodynamic database [wrm_data_latest.csv, accessed 12/2026].
+thermodynamic database wrm_data_latest.csv, accessed 12/2026.
 
 > This work used the Water-Organic-Rock-Microbe (WORM) Portal, which is
 > supported by National Science Foundation grants EAR-1949030 and
@@ -72,7 +75,7 @@ If you reuse this code, please also cite:
   geochemistry. Frontiers in Earth Science, 7, 180.
   https://doi.org/10.3389/feart.2019.00180
 
-## AI assistance
+## AI Assistance
 
 Generative AI (Claude Opus 5.5, accessed through MIT Parley, 10/2026) was used to
 help write and debug Python code in `Methane-Seep-pH-Calculations.ipynb` and
