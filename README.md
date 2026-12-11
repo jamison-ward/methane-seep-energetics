@@ -14,12 +14,12 @@ of methane seep push cores collected in Astoria Canyon off the coast of Oregon, 
 
 ## Requirements
 
-Individuals wishing to use code contained within this repository must have an account
+Individuals wishing to use the code contained within this repository must have an account
 on the WORM Portal.
 
 Please see `requirements.txt` for required packages and versions.
 
-## Running this Code
+## How to Run this Code
 
 1. Log in to the WORM Portal at https://worm-portal.asu.edu/jupyter.
 2. Upload or clone this repository into your workspace.
@@ -47,11 +47,6 @@ If you use this code or data, please cite:
 
 GitHub's "Cite this repository" button uses `CITATION.cff`.
 
-## Licenses
-
-- Code: MIT License (see `LICENSE`)
-- Data, results, figures: CC BY 4.0 (see `LICENSE-data.txt`)
-
 ## Software and Acknowledgments
 
 Calculations were run on the WORM Portal (https://worm-portal.asu.edu)
@@ -75,6 +70,11 @@ If you reuse this code, please also cite:
 - Dick, J.M. (2019). CHNOSZ: Thermodynamic calculations and diagrams for
   geochemistry. Frontiers in Earth Science, 7, 180.
   https://doi.org/10.3389/feart.2019.00180
+
+## Licenses
+
+- Code: MIT License (see `LICENSE`)
+- Data, results, figures: CC BY 4.0 (see `LICENSE-data.txt`)
 
 ## AI Assistance
 
