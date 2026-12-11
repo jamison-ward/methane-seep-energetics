@@ -1,3 +1,16 @@
+# Jupyter / Python
 .ipynb_checkpoints/
 __pycache__/
 .ssh/
+
+# AqEquil / EQ3/6 intermediate files
+eq6_extra_out/
+eqpt_files/
+iframe_figures/
+rxn_3i/
+rxn_3o/
+rxn_3p/
+rxn_6i/
+rxn_6o/
+rxn_6p/
+rxn_data0
