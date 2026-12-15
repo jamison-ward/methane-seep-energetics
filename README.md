@@ -1,6 +1,6 @@
 # Methane Seep Energetics
 
-[![DOI](https://zenodo.org/badge/1491813339.svg)](https://zenodo.org/badge/latestdoi/1491813339)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25106418.svg)](https://doi.org/10.5281/zenodo.25106418)
 
 Code and data supporting: (paper BibTeX placeholder)
 
